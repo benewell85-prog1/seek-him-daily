@@ -28,10 +28,10 @@
 <main>
   <p class="eyebrow">Seek Him Daily</p>
   <h1>Privacy policy</h1>
-  <p class="date">Last updated December 21, 2026</p>
+  <p class="date">Last updated December 24, 2026</p>
 
   <div class="summary">
-    <p>Seek Him Daily keeps your reading on your phone. It has no ads and no tracking, and it never sells your information. The only things the app sends from your phone are anonymous usage counts (which you can turn off), friend streaks (only if you turn them on: then your first name and the dates you read are shared with the friends you add) and, if you subscribe, the record of your subscription.</p>
+    <p>Seek Him Daily keeps your reading on your phone. It has no ads and no tracking, and it never sells your information. The only things the app sends from your phone are anonymous usage counts (which you can turn off), friend streaks (only if you turn them on: then your first name and the dates you read are shared with the friends you add), questions you ask the AI about a chapter (only if you use it) and, if you subscribe, the record of your subscription.</p>
   </div>
 
   <h2>What stays on your phone</h2>
@@ -71,9 +71,22 @@
     <li>A friend code made up for you, so friends can add you</li>
     <li>The dates you read (for example, “November 16”), going back about 400 days</li>
     <li>Which friends you've added</li>
+    <li>Your time zone and, if you allow notifications, the address Apple or Google gives your phone for receiving them, so we can tell you when a friend has read and stay quiet at night</li>
   </ul>
   <p>Your friends see your first name and which days you read. They never see your notes, highlights, or what you read.</p>
-  <p>This is stored with <a href="https://supabase.com/privacy">Supabase</a>, the service that runs the friend streak server. It's used only to show friend streaks.</p>
+  <p>This is stored with <a href="https://supabase.com/privacy">Supabase</a>, the service that runs the friend streak server. It's used only to show friend streaks and send friend notifications. Those notifications are delivered through <a href="https://expo.dev/privacy">Expo</a> and then Apple or Google, and can include a friend's first name. You can turn them off in Settings.</p>
+
+  <h2>Asking about a chapter (only if you use it)</h2>
+  <p>From version 1.0.8, you can ask a question about the chapter you're reading and get an answer written by AI. This is part of Plus. The app asks for your permission before your first question. When you ask, we send:</p>
+  <ul>
+    <li>Your question, and up to four earlier questions and answers about the same chapter</li>
+    <li>The chapter you have open, its text and the name of the translation</li>
+    <li>The random ID described under Subscriptions, so our server can check that you have Plus</li>
+  </ul>
+  <p>Our server, run by <a href="https://supabase.com/privacy">Supabase</a>, uses the random ID to check your subscription with RevenueCat. It then passes the question, the earlier ones and the chapter to <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, the company that makes the Claude AI, to write the answer. The random ID isn't passed to Anthropic, and Anthropic isn't told who you are. Your highlights, notes and reading history are never sent. Please don't put names or private details in a question.</p>
+  <p><strong>What we keep.</strong> We don't store your questions or the answers. To limit how many can be asked in a day, our server keeps a scrambled code made from the random ID, the date and the number of questions. We delete these after about 30 days.</p>
+  <p><strong>What Anthropic keeps.</strong> Anthropic normally deletes questions and answers within 30 days. It can keep them longer if its safety systems flag them for misuse, or if the law requires it. It doesn't use them to train its AI without our permission, and we haven't given it. <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Read how long Anthropic keeps data</a>.</p>
+  <p>The conversation in the app is gone when the app closes. If you report an answer, your email app opens with the question and answer filled in, and we receive them only if you send it.</p>
 
   <h2>Subscriptions (Seek Him Daily Plus)</h2>
   <p>Seek Him Daily Plus is an optional subscription. Apple handles the payment, so we never see your name, Apple ID or card details.</p>
